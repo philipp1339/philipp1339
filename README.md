@@ -1,13 +1,13 @@
 <div align="center">
 
-# 👾 Hi, ich bin **[Dein Name]**!
+# 👾 Hi, ich bin **Philipp Leinholz**!
 
-### Schüler · neugieriger Kopf · [Dein persönlicher Titel]
+### Schüler · neugieriger Kopf · Programmierer
 
 ```text
 ╔══════════════════════════════════════════════════════════╗
-║  STATUS: am Lernen   |   LEVEL: [dein aktuelles Level]  ║
-║  QUEST:  [dein großes Ziel]          ☺  READY!          ║
+║  STATUS: am Lernen   |   LEVEL: ambitionierter Anfänger  ║
+║  QUEST:  Das Rad neu Erfinden        ☺  READY!          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
 
@@ -19,50 +19,27 @@
 
 ## 🧑‍🚀 Kurz über mich
 
-Ich bin **[Alter]** Jahre alt und gehe in **[Klasse / Jahrgang]** an **[Schule oder Ort – nur, wenn du das teilen möchtest]**.
+Ich bin **14** Jahre alt und bin in der **9. Schulstufe / 2012** an der **IT-HTL Ybbs an der Donau**.
 
-Mich begeistert **[Thema, Fach oder Hobby]**, weil **[was du daran spannend findest]**.
+Mich begeistert **Machine Learning**, weil **es in vielen Branchen neue Möglichkeiten verspricht**.
 
-Wenn ich nicht gerade lerne, findest du mich wahrscheinlich **[deine liebste Freizeitbeschäftigung]**.
+Wenn ich nicht gerade lerne, findest du mich wahrscheinlich **am Beachvolleyballplatz**.
 
-> **Mein Motto:** „[Ein Satz, der dich motiviert — oder einfach zum Schmunzeln bringt.]“
+> **Mein Motto:** „Today’s curiosity becomes tomorrow’s innovation.“
 
 ## 🕹️ Gerade im Aufbau
 
 | Mein nächstes Level | Was dahintersteckt |
 | --- | --- |
-| 📚 **Ich lerne** | [Fach, Fähigkeit oder Technologie] |
-| 🛠️ **Ich tüftle an** | [Projekt oder Idee] |
-| 🎯 **Als Nächstes** | [Ein Ziel, das du erreichen möchtest] |
+| 📚 **Ich lerne** | die Schnittstelle zwischen Mensch und KI zu nutzen |
+| 🛠️ **Ich tüftle an** | Ideen wie KI uns tatsächlich das Leben erleichtern kann |
+| 🎯 **Als Nächstes** | möchte ich Erfahrung sammeln und von den Besten Lernen |
 
 ## 💡 Was mich ausmacht
 
-- **Das kann ich gut:** [Stärke oder Fähigkeit]
-- **Das möchte ich lernen:** [Etwas, worin du besser werden willst]
-- **Darauf bin ich stolz:** [Erfolg, Projekt oder kleiner persönlicher Meilenstein]
-- **Zufälliger Fun Fact:** [Eine harmlose, überraschende Sache über dich]
+- **Das kann ich gut:** Probleme lösen, die unlösbar scheinen
+- **Das möchte ich lernen:** Wie die  Welt außerhalb der Schule tickt
+- **Darauf bin ich stolz:** Ich gebe niemals auf
+- **Zufälliger Fun Fact:** Ich wusste schon als kleines Kind, dass ich Programmierer werden möchte
 
-## 🚀 Meine Projekte & Highlights
 
-> Noch am Anfang? Perfekt — hier darf dein erstes Projekt stehen!
-
-- **[Projektname]** — [Was es macht und was du dabei gelernt hast.] · [Link]
-- **[Erfolg oder Meilenstein]** — [Worauf du zurückblickst und warum es dir wichtig ist.]
-
-## 📬 Sag Hallo
-
-Du interessierst dich auch für **[gemeinsames Thema]**? Ich freue mich über einen netten Austausch!
-
-- **GitHub:** [@dein-benutzername](https://github.com/dein-benutzername)
-- **Kontakt:** [E-Mail oder andere Kontaktmöglichkeit — optional]
-- **Weitere Links:** [Portfolio, Schulprojekt oder Profil — optional]
-
----
-
-<div align="center">
-
-**Danke fürs Vorbeischauen!** Bleib neugierig, sei freundlich und vergiss nicht, zwischendurch zu speichern. 💾
-
-*Diese Biografie ist ein Work in Progress — genau wie ich.* 🌱
-
-</div>
